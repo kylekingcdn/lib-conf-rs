@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0-rc.2](https://github.com/kylekingcdn/lib-conf-rs/compare/lib-conf-derive-v0.5.0-rc.1...lib-conf-derive-v0.5.0-rc.2) - 2026-11-30
+
+### Chore
+
+- updated the following local packages: lib-conf-traits
+
 ## [0.5.0-rc.1](https://github.com/kylekingcdn/lib-conf-rs/compare/lib-conf-derive-v0.4.2...lib-conf-derive-v0.5.0-rc.1) - 2026-11-20
 
 ### Chore
