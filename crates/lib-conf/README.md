@@ -375,14 +375,9 @@ FOO_DEFAULT=true
 
 ### Roadmap
 
-- Extensive generation example
-  - Optional `example_value` field attr for customized assignment value used in examples
+- Generate config.file (e.g. config.toml, .env.example) for binaries
   <!--
     Notes to self:
-    - Types, traits, and impl's should be feature gated
-      - Doc root / readme install instructions should guide library authors to exposing passthrough features
-        - Handling of new feature adoption for pre-existing crates?
-          - Explicit feature for both opt-in and opt-out, throw error on `#[cfg(not(any(feature = "on", feature = "off")))]`?
     - Add public types:
       - `ExampleSchema`
         - Contains basic config tree info, rendered as hierarchical 'Groups`:
@@ -410,6 +405,15 @@ FOO_DEFAULT=true
       - `pub trait FormatExample`
         - Represents a file format
         - `fn format(example: ExampleSchema) -> ExampleOutput<Self>;`
+  -->
+- Documentation example generation
+  - Optional `example_value` field attr for customized assignment value used in examples
+  <!--
+    Notes to self:
+    - Types, traits, and impl's should be feature gated
+      - Doc root / readme install instructions should guide library authors to exposing passthrough features
+        - Handling of new feature adoption for pre-existing crates?
+          - Explicit feature for both opt-in and opt-out, throw error on `#[cfg(not(any(feature = "on", feature = "off")))]`?
   -->
 - Ignore excluded conditional-compilation fields (`#[cfg(..)]` evaluates to `false`) from detected constraints
   - Such as:
