@@ -732,7 +732,7 @@ dependencies = [
 
 [[package]]
 name = "lib-conf"
-version = "0.5.0-rc.1"
+version = "0.5.0-rc.2"
 dependencies = [
  "config",
  "dotenvy",
@@ -747,7 +747,7 @@ dependencies = [
 
 [[package]]
 name = "lib-conf-derive"
-version = "0.5.0-rc.1"
+version = "0.5.0-rc.2"
 dependencies = [
  "arbitrait",
  "lib-conf-traits",
@@ -833,7 +833,7 @@ dependencies = [
 
 [[package]]
 name = "lib-conf-ports"
-version = "0.5.0-rc.1"
+version = "0.5.0-rc.2"
 dependencies = [
  "lib-conf",
  "log",
