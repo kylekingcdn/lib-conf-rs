@@ -20,15 +20,10 @@ _enable =  [
     "dep:serde", "lib-conf?/serde", "log?/serde", "secrecy?/serde",
 ]
 # feature flags
-"derive-expand" = ["lib-conf?/derive-expand"]
+derive-expand = ["lib-conf?/derive-expand"]
 
 # module gates
-sqlx-postgres = [
-    "_enable",
-    "dep:sqlx", "sqlx?/postgres",
-    "dep:log",
-    "dep:secrecy",
-]
+sqlx = ["_enable", "dep:sqlx", "dep:log", "dep:secrecy"]
 
 [dependencies]
 lib-conf = { workspace = true, optional = true  }

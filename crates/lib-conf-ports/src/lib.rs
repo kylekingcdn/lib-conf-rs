@@ -5,7 +5,9 @@
 
 #![doc = include_str!("../README.md")]
 
-#[cfg(feature = "sqlx-postgres")]
-#[cfg_attr(docsrs, doc(cfg(feature = "sqlx-postgres")))]
-#[cfg_attr(feature = "sqlx-postgres", doc = "Contains `lib-conf` ports of [`sqlx`](::sqlx) types")]
+#[cfg(feature = "sqlx")]
+#[cfg_attr(
+    feature = "sqlx",
+    doc = "Contains `lib-conf` ports of [`sqlx`](::sqlx) types")]
+#[cfg_attr(docsrs, doc(cfg(feature = "sqlx")))]
 pub mod sqlx;
