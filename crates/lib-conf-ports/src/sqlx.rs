@@ -38,7 +38,7 @@ use std::time::Duration;
 ///
 /// if let Some(db_url) = pool_conf.url_exposed().as_ref() {
 ///     let migrate = pool_conf.migrate();
-///     let pool_options = pool_conf.into_pool_options();
+///     let pool_options: sqlx::postgres::PgPoolOptions = pool_conf.into_pool_options();
 ///
 /// #   #[allow(unused)]
 ///     if let Ok(pool) = pool_options.connect_lazy(db_url) {
