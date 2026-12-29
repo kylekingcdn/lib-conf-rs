@@ -19,7 +19,7 @@ use std::time::Duration;
 ///
 /// ```rust
 /// use serde::Deserialize;
-/// use lib_conf_ports::sqlx::postgres::{PoolConfig, PoolOverrideConfig};
+/// use lib_conf_ports::sqlx::{PoolConfig, PoolOverrideConfig};
 ///
 /// #[derive(Debug, Clone, Default, Deserialize)]
 /// struct MyAppConfig {

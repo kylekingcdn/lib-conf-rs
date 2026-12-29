@@ -14,9 +14,9 @@ Provides `lib-conf` support for 3rd party crate settings
 
 No ports are enabled by default.
 
-### `sqlx-postgres`
+### `sqlx`
 
-Enables the [`sqlx::postgres::PgPoolOptions`](https://docs.rs/sqlx/latest/sqlx/postgres/type.PgPoolOptions.html) port, [`PgPoolConfig`](https://docs.rs/lib_conf_ports/latest/lib_conf_ports/sqlx/postgres/struct.PgPoolConfig.html).
+Enables the [`sqlx::PoolOptions`](https://docs.rs/sqlx/latest/sqlx/pool/struct.PoolOptions.html) port, [`PoolConfig`](https://docs.rs/lib_conf_ports/latest/lib_conf_ports/sqlx/struct.PoolConfig.html).
 
 ## Missing a crate?
 
