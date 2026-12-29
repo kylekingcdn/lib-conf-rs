@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0-rc.3](https://github.com/kylekingcdn/lib-conf-rs/compare/lib-conf-ports-v0.5.0-rc.2...lib-conf-ports-v0.5.0-rc.3) - 2026-12-29
+
+### Doc
+
+- *(ports)* add missing driver req for doctests
+- fix doctest ports path
+
+### Feat
+
+- *(db)* driver-agnostic sqlx support
+
 ## [0.5.0-rc.2](https://github.com/kylekingcdn/lib-conf-rs/compare/lib-conf-ports-v0.5.0-rc.1...lib-conf-ports-v0.5.0-rc.2) - 2026-11-30
 
 ### Chore
